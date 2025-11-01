@@ -39,7 +39,8 @@ function searchString(letterSearch, input){
         if (input[i] === letterSearch){
         count++;
         }
-    return count; 
-    }
+    }return count; //previous issue had this line before the curly bracket cause the counter to remain at 0. the for loop would not end because its return counter was within the loop
 }
-console.log(searchString("s", input));
+console.log(searchString("s", "mississippi"));
+console.log(searchString("p", "mississippi"));
+console.log(searchString("v", "mississippi"));
